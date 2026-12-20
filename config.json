@@ -1,5 +1,5 @@
 {
-  "topic": "Rick and Morty",
+  "topic": "GTA6 gameplay",
   "language": "en",
   "days_back_steps": [25, 30],
   "video_duration": "medium",
@@ -11,7 +11,7 @@
   "font": "Montserrat",
   "extra_hashtags": ["#viral", "#reels", "#fyp"],
   "only_category": "20",
-  "require_gameplay": false,
+  "require_gameplay": true,
   "check_visuals": true,
   "block_words": ["real life", "irl", "vlog", "reaction", "unboxing"]
 }
