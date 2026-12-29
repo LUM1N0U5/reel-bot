@@ -1,7 +1,7 @@
 {
   "topic": "GTA 6 gameplay",
   "language": "en",
-  "days_back_steps": [25, 30],
+  "days_back_steps": [1, 3, 7],
   "video_duration": "medium",
   "videos_to_evaluate": 4,
   "min_score": 65,
